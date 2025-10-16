@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**Pushkar-Quant/Pushkar-Quant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Quant Projects Repository
 
-Here are some ideas to get you started:
+This is my **secondary GitHub account**, meant specifically for **quantitative projects**.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main account is [@pushkarkumarvats](https://github.com/pushkarkumarvats), where you can find:
+- Full project portfolio  
+- CV and other professional details  
+- Additional results and work
+
+---
+
+## About This Repository
+- Focused on **quantitative research, trading algorithms, and data analysis**  
+- Experiments, simulations, and proof-of-concept code  
+- Meant for sharing, collaboration, and learning in the quant domain  
+
+---
+
+## Contact
+For any collaboration or queries, you can reach me via my main account [@pushkarkumarvats](https://github.com/pushkarkumarvats) or email: `pkv.iitg@gmail.com`
